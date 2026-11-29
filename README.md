@@ -1,2 +1,2 @@
 # Inbound-Triage-RAG
-AI-powered triage for inbound business email: classifies messages, extracts data from PDF attachments, answers questions from a knowledge base from RAG and syncs results to a CRM. FastAPI, Qdrant, Airflow, LangGraph with a fine-tuned small model bench-marked against a prompted LLM.
+AI triage for an accounting firm's inbox: classifies inbound email (invoices, support, recruiting, contract questions, spam), extracts fields from PDF invoices, drafts cited answers from a knowledge base with RAG, and syncs to HubSpot. FastAPI, Qdrant, Airflow, LangGraph, fine-tuned embeddings & QLoRA vs prompted LLM.
