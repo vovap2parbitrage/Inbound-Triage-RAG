@@ -3,6 +3,7 @@ AI triage for an accounting firm's inbox: classifies inbound email (invoices, su
 
 Technology stack: FastAPI, Qdrant, Airflow, LangGraph, LangChain, QLoRA
 
+```
 Inbound-Triage-RAG/
 ├── .github/workflows/   CI workflows
 ├── backend/             FastAPI service: app/, tests/, Dockerfile, pyproject.toml
@@ -15,3 +16,4 @@ Inbound-Triage-RAG/
 ├── compose.yaml          Docker Compose for local services
 ├── .env.example         variable names only, no secrets
 └── README.md, LICENSE, .gitignore
+```
